@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Правила нашего офиса</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: linear-gradient(to bottom, #fff9f0, #ffffff);
+            max-width: 600px;
+            width: 100%;
+            padding: 60px 50px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            right: -50px;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(255, 182, 193, 0.3) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .card::after {
+            content: '';
+            position: absolute;
+            bottom: -30px;
+            left: -30px;
+            width: 150px;
+            height: 150px;
+            background: radial-gradient(circle, rgba(173, 216, 230, 0.3) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header h1 {
+            color: #8b7d8b;
+            font-size: 2.5em;
+            font-weight: normal;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .header .subtitle {
+            color: #b8a9c9;
+            font-size: 1.1em;
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+
+        .decorative-line {
+            width: 80px;
+            height: 2px;
+            background: linear-gradient(to right, #ffb7b2, #ffdac1);
+            margin: 25px auto;
+            border-radius: 2px;
+        }
+
+        .rules-container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .rule-item {
+            margin-bottom: 35px;
+            padding: 25px 30px;
+            background: rgba(255, 255, 255, 0.7);
+            border-left: 3px solid #ffdac1;
+            border-radius: 0 15px 15px 0;
+            transition: all 0.3s ease;
+        }
+
+        .rule-item:hover {
+            background: rgba(255, 255, 255, 0.9);
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .rule-number {
+            display: inline-block;
+            width: 35px;
+            height: 35px;
+            background: linear-gradient(135deg, #ffdac1, #ffb7b2);
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 35px;
+            font-size: 1.1em;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        .rule-text {
+            display: inline-block;
+            color: #6b5b6b;
+            font-size: 1.05em;
+            line-height: 1.6;
+            max-width: calc(100% - 60px);
+            vertical-align: middle;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px dashed #e0d0e0;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-message {
+            color: #9b8b9b;
+            font-size: 1.1em;
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+
+        .heart {
+            color: #ffb7b2;
+            font-size: 1.5em;
+            margin: 0 10px;
+        }
+
+        @media (max-width: 650px) {
+            .card {
+                padding: 40px 30px;
+            }
+
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .rule-text {
+                font-size: 0.95em;
+                max-width: calc(100% - 50px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="header">
+            <h1>Наш Офис</h1>
+            <div class="decorative-line"></div>
+            <p class="subtitle">Правила комфортной работы</p>
+        </div>
+
+        <div class="rules-container">
+            <div class="rule-item">
+                <span class="rule-number">1</span>
+                <span class="rule-text">Уважайте личное пространство и время коллег</span>
+            </div>
+
+            <div class="rule-item">
+                <span class="rule-number">2</span>
+                <span class="rule-text">Поддерживайте чистоту на рабочем месте и в общих зонах</span>
+            </div>
+
+            <div class="rule-item">
+                <span class="rule-number">3</span>
+                <span class="rule-text">Используйте наушники для прослушивания музыки и видео</span>
+            </div>
+
+            <div class="rule-item">
+                <span class="rule-number">4</span>
+                <span class="rule-text">Предупреждайте команду о своём отсутствии</span>
+            </div>
+
+            <div class="rule-item">
+                <span class="rule-number">5</span>
+                <span class="rule-text">Будьте вежливы и доброжелательны в общении</span>
+            </div>
+
+            <div class="rule-item">
+                <span class="rule-number">6</span>
+                <span class="rule-text">Своевременно возвращайте заёмные вещи и оборудование</span>
+            </div>
+
+            <div class="rule-item">
+                <span class="rule-number">7</span>
+                <span class="rule-text">Выключайте свет и технику, уходя последними</span>
+            </div>
+
+            <div class="rule-item">
+                <span class="rule-number">8</span>
+                <span class="rule-text">Цените идеи друг друга и поддерживайте инициативы</span>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p class="footer-message">
+                Вместе мы создаём атмосферу <span class="heart">♥</span> уважения и продуктивности
+            </p>
+        </div>
+    </div>
+</body>
+</html>
